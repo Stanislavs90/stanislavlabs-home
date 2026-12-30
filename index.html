@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Stanislav Labs</title>
-<meta name="claude:search" content="Home page and project index for Stanislav Labs: 3D browser games, machine cutaways, walks through Odessa, small web apps and mortgage data tools. Visitors open any live project, see what is still in the workshop and find older code on GitHub. White and enamel blue, with pictures taken from each project and labels like Odessa street signs.">
+<meta name="claude:search" content="Home page and project index for Stanislav Labs: 3D browser games, a sailing simulator, machine cutaways, walks through Odessa, small web apps and mortgage data tools. Visitors open any live project, see what is still in the workshop and find older code on GitHub. White and enamel blue, with pictures taken from each project and labels like Odessa street signs.">
 <meta name="description" content="3D games, machine cutaways, walks through Odessa and data tools. Everything runs in your browser.">
 <meta property="og:title" content="Stanislav Labs">
 <meta property="og:description" content="3D games, machine cutaways, walks through Odessa and data tools. Everything runs in your browser.">
@@ -46,13 +46,13 @@ nav a:hover{text-decoration-thickness:3px}
 .slats a:hover,.slats a:focus-visible{flex-grow:1.7}
 .slats a:focus-visible{outline-offset:-5px;outline-color:#fff}
 .slats .sign{position:absolute;left:10px;bottom:12px;max-width:calc(100% - 20px)}
-@media(max-width:760px){.top .in{grid-template-columns:minmax(0,1fr)}.slats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:230px;height:auto}.slats .last{grid-column:1/-1}.slats .last img{object-position:50% 64%}.slats .sign{left:6px;bottom:8px;max-width:calc(100% - 12px);font-size:17px;padding:7px 9px}}
+@media(max-width:900px){.top .in{grid-template-columns:minmax(0,1fr)}.slats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:230px;height:auto}.slats .last{grid-column:span 2}.slats .last img{object-position:50% 64%}.slats .sign{left:6px;bottom:8px;max-width:calc(100% - 12px);font-size:17px;padding:7px 9px}}
 </style>
 <header>
 <div class="top"><div class="in">
 <h1>Stanislav Labs</h1>
 <div><p>I make 3D games, cutaway machines, walks through Odessa and tools for mortgage data. The online ones run in your browser, with nothing to install.</p>
-<nav aria-label="Sections"><a href="#machines">Machines</a><a href="#animals">Animals</a><a href="#odessa">Odessa</a><a href="#apps">Apps</a><a href="#data">Data tools</a><a href="#workshop">Workshop</a><a href="#older">Older code</a></nav></div>
+<nav aria-label="Sections"><a href="#machines">Machines</a><a href="#animals">Animals</a><a href="#boats">Boats</a><a href="#odessa">Odessa</a><a href="#apps">Apps</a><a href="#data">Data tools</a><a href="#workshop">Workshop</a><a href="#older">Older code</a></nav></div>
 </div></div>
 <div class="slats">
 <a href="https://how-machines-move.stanislavlabs.com"><img src="img/s-engine.jpg" alt="Cutaway four-cylinder engine"><span class="sign">Machines</span></a>
@@ -61,6 +61,7 @@ nav a:hover{text-decoration-thickness:3px}
 <a href="https://walk-to-lanzheron-hd.stanislavlabs.com"><img src="img/s-sea.jpg" alt="Path down to the sea in Odessa"><span class="sign">Lanzheron</span></a>
 <a href="https://dog-park-simulator.stanislavlabs.com"><img src="img/s-dog.jpg" alt="Jaxx, a scruffy silver dog in a blue harness"><span class="sign">Dog park</span></a>
 <a href="https://chicken-simulator.stanislavlabs.com"><img src="img/s-chicken.jpg" alt="Rhode Island Red hen in a farmyard"><span class="sign">Chicken</span></a>
+<a href="https://sailing-simulator.stanislavlabs.com"><img src="img/s-boat.jpg" alt="Blue sloop under a striped spinnaker"><span class="sign">Sailing</span></a>
 <a class="last" href="https://alligator-simulator.stanislavlabs.com"><img src="img/s-gator.jpg" alt="Gary the alligator, jaws open, in an office"><span class="sign">Alligator</span></a>
 </div>
 </header>
@@ -116,6 +117,20 @@ nav a:hover{text-decoration-thickness:3px}
 <a class="card" href="https://chicken-simulator.stanislavlabs.com"><div class="pic"><img src="img/chicken.jpg" alt="Hen in front of a red barn" loading="lazy"></div><h3>Chicken simulator</h3><p>Eight breeds, hen or rooster. Start at the bottom of the pecking order, hide from the hawk and cross the road.</p></a>
 <a class="card wide" href="https://alligator-simulator.stanislavlabs.com"><div class="pic"><img src="img/gator.jpg" alt="Alligator in a red vest beside smashed cubicles while a coworker runs" loading="lazy"></div><h3>Emotional support alligator simulator</h3><p>Gary has a vest and a full workday. Eat the staplers, break the printers, comfort the coworkers and survive the performance review.</p></a>
 </div></div></section>
+
+<style>
+#boats{background:#0b5a78;color:#fff}#boats .lead{color:#d6ecf5}
+.sea{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:4px;margin-bottom:28px}
+.sea img{aspect-ratio:8/5}.sea img:first-child{grid-row:span 2}
+#boats .btn:focus-visible{outline-color:#fff}
+@media(max-width:640px){.sea{grid-template-columns:repeat(2,minmax(0,1fr))}.sea img:first-child{grid-column:1/-1;grid-row:auto}}
+</style>
+<section id="boats" class="band"><div class="in">
+<h2>Sailing and boating simulator</h2>
+<p class="lead">Six boats, one island bay and a wind that keeps shifting. Learn to tack, race around the buoys, haul lobster traps, rescue a paddler and look for the whale.</p>
+<div class="sea"><img src="img/boat-sloop.jpg" alt="Blue sloop flying a striped spinnaker near a lighthouse" loading="lazy"><img src="img/boat-harbor.jpg" alt="Lobster boat coming into a small harbor town" loading="lazy"><img src="img/boat-cat.jpg" alt="Catamaran with a rainbow sail at sunset" loading="lazy"></div>
+<a class="btn" href="https://sailing-simulator.stanislavlabs.com">Cast off</a>
+</div></section>
 
 <section id="odessa" class="band blue"><div class="in">
 <h2>Walks through Odessa</h2>
